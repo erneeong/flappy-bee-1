@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Buzz Pilot",
+  "short_name": "Buzz Pilot",
+  "description": "Tap to keep a little pilot bee flying through a pastel meadow. Collect pollen, grab power-ups and earn medals.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#bfe6ff",
+  "theme_color": "#a9dcff",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/home.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Home screen with the pilot bee" },
+    { "src": "screenshots/flying.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Flying between flower stems" }
+  ]
+}
